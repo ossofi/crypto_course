@@ -21,3 +21,9 @@
 
 # Environment Variables
 .env
+
+# System files Mac
+.DS_Store
+
+# OpenZeppelin 
+.openzeppelin/
